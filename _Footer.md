@@ -1,0 +1,1 @@
+[pyTelegramOIDC](Home) · [PyPI](https://pypi.org/project/pyTelegramOIDC/) · [Changelog](https://github.com/S1qwy/pyTelegramOIDC/blob/main/CHANGELOG.md) · [Telegram Login](https://core.telegram.org/bots/telegram-login)
